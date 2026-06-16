@@ -1,4 +1,4 @@
-# Desafio 2 — Divulgação de Vagas com SQLite
+# Desafio 2 — Tabularium
 
 ## Visão geral
 
@@ -8,6 +8,8 @@ No desafio anterior, os dados ficavam apenas em memória.
 Agora, a aplicação deve salvar e consultar informações em **SQLite**, com foco em modelagem de dados, estrutura de tabela e operações básicas com SQL.
 
 A ideia aqui é começar a trabalhar com persistência real sem adicionar complexidade desnecessária de infraestrutura.
+
+O nome Tabularium vem do arquivo de registros da Roma Antiga, associado ao armazenamento de documentos públicos e administrativos. Neste desafio, a API evolui: as vagas deixam de existir apenas em memória e passam a ser persistidas em SQLite, com estrutura de tabela e queries SQL escritas manualmente.
 
 ## Stack obrigatória
 
